@@ -1,1 +1,27 @@
-
+{
+  "name": "gombesmix-pro",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "build:win": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.dargombes.gombesmix",
+    "productName": "GOMBESMix PRO",
+    "win": {
+      "target": ["nsis", "portable"],
+      "arch": ["x64"]
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "manifest.json",
+      "sw.js",
+      "**/*"
+    ]
+  }
+}
